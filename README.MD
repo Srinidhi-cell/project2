@@ -39,10 +39,6 @@ The `main()` function initializes and executes the elevator controller.
 - **Libraries:** iostream, vector, algorithm, conio.h, chrono, thread, limits, ctime
 - **Development Tools:** MinGW, CMake, Visual Studio Code
 
-## Sample Output
-
-The simulation displays a terminal-based representation of the lift building along with the final elevator status, including floor position, movement status and door state.
-
 ## Limitations
 
 - Terminal-based output with limited graphical representation.
